@@ -6,10 +6,7 @@ A free, open-source BI dashboard platform with AI-powered natural language inter
 
 ## 📚 Project Documentation
 
-- **[System Architecture](SYSTEM_ARCHITECTURE.md)** - Complete architecture diagrams and component interactions
-- **[Agent Description](AGENT_DESCRIPTION.md)** - Detailed description of agent capabilities, tools, and reasoning style
-- **[Project Requirements Checklist](PROJECT_REQUIREMENTS_CHECKLIST.md)** - Verification of all requirements
-- **[Demo Video Script](DEMO_VIDEO_SCRIPT.md)** - Script for creating the demo video
+- **[Agent Description](AGENT_DESCRIPTION.md)** - Agent capabilities, tools and reasoning style
 
 ## 🚀 Features
 
@@ -32,8 +29,8 @@ A free, open-source BI dashboard platform with AI-powered natural language inter
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd Project
+git clone https://github.com/ar-baazaja/Power-BI-Dashboard-Agent.git
+cd Power-BI-Dashboard-Agent
 ```
 
 ### 2. Install Python Dependencies
@@ -381,18 +378,8 @@ Contributions are welcome! Please feel free to submit issues or pull requests.
 - Export to Power BI for advanced analysis
 - Q&A chatbot provides data insights without creating charts
 
-## 📚 Project Documentation
-
-For detailed information about the agent system:
-
-- **[System Architecture](SYSTEM_ARCHITECTURE.md)** - Complete architecture diagrams and component interactions
-- **[Agent Description](AGENT_DESCRIPTION.md)** - Detailed description of agent capabilities, tools, and reasoning style
-- **[Project Requirements Checklist](PROJECT_REQUIREMENTS_CHECKLIST.md)** - Verification of all requirements
-- **[Demo Video Script](DEMO_VIDEO_SCRIPT.md)** - Script for creating the demo video
-- **[Submission Checklist](SUBMISSION_CHECKLIST.md)** - Final submission guide
-
 ---
 
-**Built with ❤️ using FastAPI, React, TypeScript, and Gemini AI**
+Built by [Arbaz Awan](https://github.com/ar-baazaja) with FastAPI, React, TypeScript and Gemini.
 
 **Practical Agent System** - Performs real actions with comprehensive evaluation metrics
